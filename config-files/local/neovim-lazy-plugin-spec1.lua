@@ -1,6 +1,6 @@
 return {
   {
-    "ggandor/leap.nvim",
+    "https://codeberg.org/andyg/leap.nvim",
     version = "*"
   },
   { "ntk148v/habamax.nvim", dependencies={ "rktjmp/lush.nvim" } }
